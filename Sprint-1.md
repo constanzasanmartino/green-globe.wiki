@@ -15,8 +15,8 @@
 ###  Retrospective
 
 ¿Qué cosas han funcionado bien?
-1-Pudimos comenzar a comprender cómo utilizar la metodología.
-2- Mostramos mucha predisposición para realización de las actividades del sprint. Todos los miembros del equipo tuvo responsabilidades que cumplir y no hubo ningún miembro que quedó sin realizar ninguna tarea. 
+1. Pudimos comenzar a comprender cómo utilizar la metodología.
+2. Mostramos mucha predisposición para realización de las actividades del sprint. Todos los miembros del equipo tuvo responsabilidades que cumplir y no hubo ningún miembro que quedó sin realizar ninguna tarea. 
 
 ¿Qué cosas hay que mejorar?
 1- Debemos mejorar el accionar en general del grupo para cumplimentar con el sprint en tiempo y forma. 
