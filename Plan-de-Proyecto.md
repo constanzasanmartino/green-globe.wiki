@@ -39,3 +39,25 @@ Velocidad
 
 Es la observación empírica de la capacidad del equipo para finalizar trabajo por Sprint. Es una medición del esfuerzo realizado es decir de ​costos.Se tomará esta métrica en story points quemados.
 
+Capacidad del equipo
+
+Miembro del equipo
+Horas semanales
+Chiesa, María Paula
+10
+Pailler, Manuels
+10
+Rodriguez, Lucas
+10
+Sanmartino, María Constanza
+10
+
+
+Podemos ver que cada uno de los integrantes destinará alrededor de 20 horas hombre por Sprint al proyecto, es decir, 10 horas semanales. Llegamos a estas cantidades teniendo en cuenta las horas que cada uno dispone fuera de las horas de cursado, horas laborales, horas de descanso, de recreación, comprometiéndonos a 10 horas semanales que podrán ser administradas individualmente como cada uno considere mejor.
+
+
+Estimaciones 
+Elegimos estimar en puntos de historia, basándonos en la experiencia de uno de los miembros del equipo en la realización de un proyecto similar y el juicio de expertos para asignar el peso a cada historia y para decidir también cuáles historias de usuario íbamos a poder completar en cada Sprint, procurando que lo comprometido pueda ser llevado a cabo antes que no poder llegar al objetivo del Sprint.
+
+
+
