@@ -4,11 +4,15 @@
 ### Fecha Fin: 24/04/2020
 
 
+
 ###  Objetivo del Sprint:
 
 * US Consultar listado de eventos.
 
-## Retrospective
+
+
+
+###  Retrospective
 
 ¿Qué cosas han funcionado bien?
 1-Pudimos comenzar a comprender cómo utilizar la metodología.
