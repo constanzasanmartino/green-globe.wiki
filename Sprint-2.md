@@ -13,7 +13,7 @@
 * Corregir US del Sprint 1: consultar listado de eventos.
 
 
-## Criterio de hecho
+### Criterio de hecho
 
 * El trabajo de todos los miembros del equipo de desarrollo tiene que estar totalmente integrado en cada iteración.
 * El trabajo de cada miembro del equipo ha sido revisado por al menos otro miembro del equipo.
