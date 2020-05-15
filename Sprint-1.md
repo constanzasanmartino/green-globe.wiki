@@ -1,7 +1,9 @@
 # Sprint 1
 
-###  Fecha Inicio: 10/04/2020
-### Fecha Fin: 24/04/2020
+###  Fecha Inicio: 
+10/04/2020
+### Fecha Fin: 
+24/04/2020
 
 
 ###  Objetivo del Sprint:
