@@ -7,13 +7,13 @@ El alcance de la propuesta aplica a todos los usuarios que deseen mejorar y pres
 
 ## Herramientas
 
-Ionic - Angular: https://ionicframework.com/docs/
+* Ionic - Angular: https://ionicframework.com/docs/
 
-GitHub: https://github.com/
+* GitHub: https://github.com/
 
-ZenHub: https://www.zenhub.com/
+* ZenHub: https://www.zenhub.com/
 
-Android Studio:https://developer.android.com/studio
+* Android Studio:https://developer.android.com/studio
 
 
 ## Métricas
