@@ -4,12 +4,11 @@
 ### Fecha Fin: 24/04/2020
 
 
-
 ###  Objetivo del Sprint:
 
-* US Consultar listado de eventos.
-
-
+* Consultar listado de eventos.
+* Conexión con la base de datos.
+* Diseño de interfaz.
 
 
 ###  Retrospective
