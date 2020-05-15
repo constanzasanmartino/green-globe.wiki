@@ -1,4 +1,3 @@
-# Sprint 1
 
 ###  Fecha Inicio: 
 10/04/2020
