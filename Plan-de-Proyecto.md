@@ -4,6 +4,14 @@
 Red social orientada a la creación de eventos de ayuda al medioambiente. El objetivo de la misma es brindar un lugar de encuentro entre personas que desean contribuir al bienestar del medio ambiente.
 El alcance de la propuesta aplica a todos los usuarios que deseen mejorar y preservar el estado del medioambiente con la organización y participación de eventos de ayuda a la naturaleza. Este proyecto tiene la posibilidad de llegar a todas las personas con acceso a internet con el fin de integrar una red social y contribuir al medioambiente en el barrio/ciudad donde vive y, si desea, en otros lugares geográficos también. La app será construida solo para Android.
 
+## Criterio de hecho
+
+* El trabajo de todos los miembros del equipo de desarrollo tiene que estar totalmente integrado en cada iteración.
+* El trabajo de cada miembro del equipo ha sido revisado por al menos otro miembro del equipo.
+* El Product Owner ha validado y aceptado el objetivo/requisito.
+* Diseños responsive.
+* Testing funcional.
+
 
 ## Herramientas
 
