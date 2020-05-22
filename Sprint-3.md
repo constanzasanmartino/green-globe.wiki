@@ -4,6 +4,12 @@
 /05/2020
 
 ###  Objetivo del Sprint:
+*  US 16: Ver comentarios de un evento.
+*  US 18: Defecto: listado de eventos.
+*  US 19: Defecto: filtro de eventos.
+*  US 20: Defecto.
+*  US 21: Defecto/Mejora.
+*  US 22: Defecto: iconos de redes sociales.
 
 
 ### Criterio de hecho
