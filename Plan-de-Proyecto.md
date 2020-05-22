@@ -44,13 +44,13 @@ Es la observación empírica de la capacidad del equipo para finalizar trabajo p
 ## Capacidad del equipo
 
 Miembro del equipo - Horas semanales
-* Chiesa, María Paula: 10 hs
-* Pailler, Manuels: 10 hs
-* Rodriguez, Lucas: 10 hs
-* Sanmartino, María Constanza: 10 hs
+* Chiesa, María Paula: 5 hs
+* Pailler, Manuels: 5 hs
+* Rodriguez, Lucas: 5 hs
+* Sanmartino, María Constanza: 5 hs
 
 
-Podemos ver que cada uno de los integrantes destinará alrededor de 20 horas hombre por Sprint al proyecto, es decir, 10 horas semanales. Llegamos a estas cantidades teniendo en cuenta las horas que cada uno dispone fuera de las horas de cursado, horas laborales, horas de descanso, de recreación, comprometiéndonos a 10 horas semanales que podrán ser administradas individualmente como cada uno considere mejor.
+Podemos ver que cada uno de los integrantes destinará alrededor de 10 horas hombre por Sprint al proyecto, es decir, 5 horas semanales. Llegamos a estas cantidades teniendo en cuenta las horas que cada uno dispone fuera de las horas de cursado, horas laborales, horas de descanso, de recreación, comprometiéndonos a 5 horas semanales que podrán ser administradas individualmente como cada uno considere mejor.
 
 
 ## Estimaciones 
