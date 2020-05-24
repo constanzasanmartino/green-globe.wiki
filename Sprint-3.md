@@ -10,7 +10,7 @@
 *  US 20: Defecto.
 *  US 21: Defecto/Mejora.
 *  US 22: Defecto: iconos de redes sociales.
-*  Spyke: investigar sobre herramientas de testing automático.
+*  Spike: investigar sobre herramientas de testing automático.
 
 ### Capacidad
 Miembro del equipo - Horas semanales
