@@ -1,7 +1,7 @@
 ###  Fecha Inicio: 
-/05/2020
+22/05/2020
 ### Fecha Fin: 
-/05/2020
+05/06/2020
 
 ###  Objetivo del Sprint:
 *  US 16: Ver comentarios de un evento.
