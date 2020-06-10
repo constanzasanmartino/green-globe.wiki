@@ -66,3 +66,26 @@ Total horas estimadas: 28 hs
 * El Product Owner ha validado y aceptado el objetivo/requisito.
 * Diseños responsive.
 * Testing funcional.
+
+### Restropectiva
+#### ¿Qué cosas han funcionado bien?
+1. Mejoramos el accionar en general del grupo y así logramos cumplir con los objetivos del sprint en tiempo y forma.
+2. Las historias fueron desarrolladas en base a los criterios de aceptación.
+3. Investigamos sobre automatización de pruebas para poder implementar en el próximo sprint.
+4. Hubo una mejor distribución de las tareas durante el sprint.
+
+#### ¿Qué cosas hay que mejorar?
+1. Implementar testing automatizado.
+2. Desarrollar más casos de prueba.
+3. Incrementar la comunicación con el PO.
+
+#### ¿Qué cosas nuevas se desean implementar para el próximo Sprint?
+1. Testing automatizado.
+2. Casos de prueba.
+3. Incrementar comunicación con el PO.
+
+
+
+
+
+
