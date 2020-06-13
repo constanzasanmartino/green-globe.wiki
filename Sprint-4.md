@@ -11,8 +11,9 @@
 ### Capacidad
 Miembro del equipo - Horas semanales
 * Chiesa, María Paula: 4 hs
-* Rodriguez, Lucas: 4 hs
+* Rodriguez, Lucas: 5 hs
 * Sammartino, María Constanza: 5 hs
+
 Total sprint: 26 hs
 
 ### Estimaciones
@@ -24,13 +25,13 @@ Total sprint: 26 hs
 
 2. Implementar testing 
 * Unitario	3 hs
-* No funcional 	2 hs
+* No funcional 	4 hs
 
 3. Generar documento de Release	   3 hs
 
 4. Generar plan de release V 2.0   4 hs
 
-Total horas estimadas: 23 hs
+Total horas estimadas: 25 hs
 
 
 
