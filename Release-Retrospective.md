@@ -8,3 +8,8 @@
 ### ¿Qué cosas hay que mejorar?
 1.  Intentar aumentar la productividad del equipo por sprint.
 2. Desarrollar más testing documentado. 
+
+### Notas sobre el curso
+- La cuarentena y el modo de trabajo virtual de la materia nos ayudo a aprovechar más los espacios con el profe y con el equipo, al tener más accesible la comunicación.
+- La forma en que está estructurada la materia nos permitió entender con mayor profundidad cómo se aplican realmente las metodologías ágiles, acercándonos a la realidad de cómo se trabaja en Scrum, bajando a tierra todo el conocimiento previo de la materia Ingeniería de Software.
+- Consideramos negativo el no poder recuperar el parcial para llegar a la Aprobación Directa, ya que la instancia de evaluación más importante nos parece que es el Trabajo Práctico, al cual le dedicamos muchísimo tiempo y es injusto que por un parcial que no refleja lo que sabemos y entendemos de la materia se pierda el valor de todo ese esfuerzo.
