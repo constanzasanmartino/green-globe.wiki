@@ -1,5 +1,3 @@
-# Repositorio
-El proyecto se encuentra almacenado en un repositorio Github su url es: https://github.com/constanzasanmartino/green-globe.git. 
 
 # Versionado
 Las versiones se identificaran con una nomenclatura numérica con la siguiente estructura  :
